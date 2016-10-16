@@ -2,7 +2,7 @@ cd build/android/project/build/outputs/apk/
 
 Create a key if it doesn't exist (only once)
 
-keytool -genkey -alias wisyou -keyalg RSA -keysize 2048 -validity 10000
+keytool -genkey -alias PROJECTNAME -keyalg RSA -keysize 2048 -validity 10000
 
 Build APK for both unsigned apk
 Crosswalk generates 2 apk's (arm & x86)

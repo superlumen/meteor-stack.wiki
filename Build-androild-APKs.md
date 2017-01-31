@@ -12,5 +12,5 @@ Crosswalk generates 2 apk's (arm & x86)
 - jarsigner -digestalg SHA1 android-x86-release-unsigned.apk KEYSTORE
 
 ##### Align packages
-- ~/Library/Android/sdk/build-tools/23.0.1/zipalign 4 android-armv7-release-unsigned.apk getspeed-arm.apk
-- ~/Library/Android/sdk/build-tools/23.0.1/zipalign 4 android-x86-release-unsigned.apk getspeed-x86.apk
+- ~/Library/Android/sdk/build-tools/23.0.1/zipalign 4 android-armv7-release-unsigned.apk NAME-arm.apk
+- ~/Library/Android/sdk/build-tools/23.0.1/zipalign 4 android-x86-release-unsigned.apk NAME-x86.apk
